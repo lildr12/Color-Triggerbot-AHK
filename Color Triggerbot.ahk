@@ -33,11 +33,11 @@ key_exit	:= 	"HOME"		; Triggerbot script exit
 key_hold	:=	"LShift" 		; key that you hold to shoot for you	
  
 ;SETTINGS
-pixel_box	:=	1	; MIN- 3      MAX- 8	
+pixel_box	:=	8	; MIN- 3      MAX- 8	
 pixel_sens	:=  100		; Higher Number = more color sensitive; Less Number = less color sensitive 		
 pixel_color	:=	0x79F8FB 	; Pixel Color
-tap_time	:=	1		; Delay in MS between shots
-scan_time   :=  100 ; Delay in MS between pixel scanning
+tap_time	:=	0		; Delay in MS between shots
+scan_time   :=  0 ; Delay in MS between pixel scanning
  
  
 ;===================================================================================
